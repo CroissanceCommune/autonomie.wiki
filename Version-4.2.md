@@ -12,4 +12,15 @@ Gestion d'affaire
 Gestion comptable
 * configuration -> numero de facture avec variable, libelle d'ecriture avec variable
 
+Gestion sociale
+* menu au sein d'une "fiche"
+* configuration -> etape de parcours
+* creation etape de parcours (situation cae quasi obsolete)
 
+Gestion formation
+* catalogue formation
+* fiche formateur dans la gestion sociale
+
+
+Annuaire
+* split en plusieurs
