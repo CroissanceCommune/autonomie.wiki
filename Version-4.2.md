@@ -1,0 +1,15 @@
+Gestion de projets
+* configuration -> typage des projet (classique, formation chantier par defaut)
+* configuration -> choix des types d'affaires acceptee par projet
+* creation projet -> type de projet
+
+Gestion d'affaire 
+* configuration -> typage des affaire
+* configuration -> activation des mentions par type et etape
+* configuration -> gestion documentaire par type et etape
+* creation d'une affaire
+
+Gestion comptable
+* configuration -> numero de facture avec variable, libelle d'ecriture avec variable
+
+
