@@ -21,6 +21,17 @@ Gestion formation
 * catalogue formation
 * fiche formateur dans la gestion sociale
 
+Client
+* ajout champ pour stocker numero immatriculation des personnes morales
 
-Annuaire
-* split en plusieurs
+Devis/facture
+
+Note de depense
+
+Accompagnement
+* la configuratione et le renseignement des  champs actions financees sont facultatifs
+
+Enseignes
+* split de l'annuaire en plusieurs
+* nouveaux champs pour surcharger le compte de la cae par defaut
+
