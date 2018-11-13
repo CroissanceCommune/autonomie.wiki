@@ -10,6 +10,7 @@ Gestion d'affaire
 * creation d'une affaire
 
 Gestion comptable
+* configuration -> les préfixes des numéros de facture se configurent désormais dans Configuration du module Vente -> Configuration comptable du module vente -> Numérotation des factures
 * configuration -> numero de facture avec variable, libelle d'ecriture avec variable
 
 Gestion sociale
@@ -25,6 +26,7 @@ Client
 * ajout champ pour stocker numero immatriculation des personnes morales
 
 Devis/facture
+configuration -> Les mentions des sorties pdf sont désormais configurées dans Configuration -> Module Vente -> Sorties PDF
 
 Note de depense
 
