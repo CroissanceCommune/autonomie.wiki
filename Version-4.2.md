@@ -34,6 +34,7 @@ Accompagnement
 * la configuratione et le renseignement des  champs actions financees sont facultatifs
 
 Enseignes
-* split de l'annuaire en plusieurs
+* split de l'annuaire en plusieurs. 
+* chaque mail -> bouton creer un mail
 * nouveaux champs pour surcharger le compte de la cae par defaut
 
